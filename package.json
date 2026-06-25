@@ -1,0 +1,21 @@
+{
+  "name": "digsafe-cli",
+  "version": "0.0.1",
+  "type": "module",
+  "bin": {
+    "digsafe": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "login": "bun run src/index.ts login",
+    "tickets": "bun run src/index.ts tickets list",
+    "check": "bunx tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^15.0.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "bun-types": "^1.3.14"
+  }
+}
